@@ -65,7 +65,7 @@ RTVN-HSIP-Preemptive-Traffic-AI/
 │   ├── render.js                     # UI & telemetry rendering
 │   └── notification-preview.js       # Receiver sync & Web Speech TTS
 ├── rtvn_hsip_cv_engine.py            # Python IRC:35/IRC:73 physics, CV & SHA-256 engine
-├── ├── sample_data/
+├── sample_data/
 │   ├── traffic_cases.json            # Sample scenarios for the web dashboard
 │   └── corridor_telemetry_logs.json  # Verified Python engine output & SHA-256 logs
 ├── requirements.txt                  # Python dependencies
