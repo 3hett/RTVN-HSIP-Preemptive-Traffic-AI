@@ -1,0 +1,153 @@
+{
+  "schema_version": "2.0",
+  "generated_utc": "2026-12-06T00:57:28Z",
+  "irc73_ssd_benchmarks": {
+    "dry_60_kmh": {
+      "lag_m": 41.7,
+      "braking_m": 40.49,
+      "total_ssd_m": 82.19
+    },
+    "wet_60_kmh_uncontrolled": {
+      "lag_m": 41.7,
+      "braking_m": 78.74,
+      "total_ssd_m": 120.44
+    },
+    "wet_42_kmh_controlled": {
+      "lag_m": 29.19,
+      "braking_m": 38.58,
+      "total_ssd_m": 67.77
+    }
+  },
+  "telemetry_records": [
+    {
+      "case_id": "CASE-0001",
+      "track_id": 101,
+      "plate_number": "GJ-01-HX-4821",
+      "vehicle_class": "Sedan",
+      "corridor_profile": "URBAN_500M",
+      "node_spacing_m": 500.0,
+      "surface_condition": "DRY_ASPHALT",
+      "friction_coeff_f": 0.35,
+      "enforced_limit_kmh": 60.0,
+      "node1_speed_kmh": 74.2,
+      "node2_speed_kmh": 53.5,
+      "sdlp_m": 0.042,
+      "ssd_required_m": 113.5,
+      "ttc_s": 3.57,
+      "drac_ms2": 0.94,
+      "escalation_level": 1,
+      "status": "SELF_RECTIFIED_AT_NODE_2_RS_0_FINE",
+      "requires_officer_gate": false,
+      "officer_decision": "NOT_REQUIRED",
+      "node3_signal_state": "GREEN",
+      "hsip_preempt_trigger_s": null,
+      "fine_inr": 0,
+      "demerit_points": 0,
+      "veri_signature": null,
+      "timestamp_utc": "2026-12-06T00:57:28Z",
+      "bsa2023_sha256": "2096f5d28e49b4fa3921815c96cf28450edadf7af17d25c1b968ed0c47f07f7f",
+      "audit_events": [
+        "Node 1 RTVN alert dispatched (v=74.2 km/h > 60 km/h)",
+        "Node 2 rectified (v=53.5 km/h <= 60 km/h); closed with Rs. 0 fine"
+      ]
+    },
+    {
+      "case_id": "CASE-0002",
+      "track_id": 102,
+      "plate_number": "GJ-01-KP-9012",
+      "vehicle_class": "SUV",
+      "corridor_profile": "URBAN_500M",
+      "node_spacing_m": 500.0,
+      "surface_condition": "DRY_ASPHALT",
+      "friction_coeff_f": 0.35,
+      "enforced_limit_kmh": 60.0,
+      "node1_speed_kmh": 78.4,
+      "node2_speed_kmh": 82.1,
+      "sdlp_m": 0.108,
+      "ssd_required_m": 123.63,
+      "ttc_s": 3.04,
+      "drac_ms2": 1.3,
+      "escalation_level": 2,
+      "status": "NODE_3_CONFIRMED_LEVEL_2_CHALLAN",
+      "requires_officer_gate": false,
+      "officer_decision": "CONFIRM_LEVEL_2",
+      "node3_signal_state": "GREEN",
+      "hsip_preempt_trigger_s": null,
+      "fine_inr": 2000,
+      "demerit_points": 3,
+      "veri_signature": null,
+      "timestamp_utc": "2026-12-06T00:57:28Z",
+      "bsa2023_sha256": "8c56d931b5d5b5fcaf59fe72b38a457c7ffcb170ec76dd8f936f0dfda0ee3403",
+      "audit_events": [
+        "Node 1 RTVN alert dispatched (v=78.4 km/h > 60 km/h)",
+        "Node 2 unrectified (v=82.1 km/h); paused for Node 3 officer review",
+        "Officer confirmed Level 2 e-Challan (Rs. 2000 + 3 pts)"
+      ]
+    },
+    {
+      "case_id": "CASE-0003",
+      "track_id": 103,
+      "plate_number": "GJ-27-TC-7740",
+      "vehicle_class": "Hatchback",
+      "corridor_profile": "HIGHWAY_1KM",
+      "node_spacing_m": 1000.0,
+      "surface_condition": "MONSOON_WET",
+      "friction_coeff_f": 0.18,
+      "enforced_limit_kmh": 42.0,
+      "node1_speed_kmh": 106.5,
+      "node2_speed_kmh": null,
+      "sdlp_m": 0.7,
+      "ssd_required_m": 322.1,
+      "ttc_s": 1.53,
+      "drac_ms2": 5.13,
+      "escalation_level": 3,
+      "status": "NODE_3_CONFIRMED_LEVEL_3_HSIP_ACTIVE",
+      "requires_officer_gate": false,
+      "officer_decision": "CONFIRM_LEVEL_3_HSIP",
+      "node3_signal_state": "PREEMPTED_RED",
+      "hsip_preempt_trigger_s": 29.3,
+      "fine_inr": 10000,
+      "demerit_points": 6,
+      "veri_signature": null,
+      "timestamp_utc": "2026-12-06T00:57:28Z",
+      "bsa2023_sha256": "295dfb556ecc0315992deeb9a29540c1b0ccbba3aa00035570f95a97d02bb326",
+      "audit_events": [
+        "Node 1 extreme trigger (v=106.5 km/h, SDLP=0.7 m)",
+        "Officer confirmed Level 3 HSIP (preempt_t=29.3s, PCR dispatched)"
+      ]
+    },
+    {
+      "case_id": "CASE-0004",
+      "track_id": 104,
+      "plate_number": "UNREADABLE",
+      "vehicle_class": "SUV",
+      "corridor_profile": "URBAN_500M",
+      "node_spacing_m": 500.0,
+      "surface_condition": "DRY_ASPHALT",
+      "friction_coeff_f": 0.35,
+      "enforced_limit_kmh": 60.0,
+      "node1_speed_kmh": 86.0,
+      "node2_speed_kmh": null,
+      "sdlp_m": 0.516,
+      "ssd_required_m": 142.96,
+      "ttc_s": 2.4,
+      "drac_ms2": 2.08,
+      "escalation_level": 3,
+      "status": "NODE_3_CONFIRMED_LEVEL_3_HSIP_ACTIVE",
+      "requires_officer_gate": false,
+      "officer_decision": "CONFIRM_LEVEL_3_HSIP",
+      "node3_signal_state": "PREEMPTED_RED",
+      "hsip_preempt_trigger_s": 16.43,
+      "fine_inr": 10000,
+      "demerit_points": 6,
+      "veri_signature": "VeRi_VisualEmbedding_CosineSim_0.96",
+      "timestamp_utc": "2026-12-06T00:57:28Z",
+      "bsa2023_sha256": "76486881afd66d38873cbe1964b89c2522281fa81738b8483aba6832eacd8749",
+      "audit_events": [
+        "ANPR failed; Siamese VeRi visual lock engaged",
+        "Node 1 extreme trigger (v=86.0 km/h, SDLP=0.516 m)",
+        "Officer confirmed Level 3 HSIP (preempt_t=16.43s, PCR dispatched)"
+      ]
+    }
+  ]
+}
